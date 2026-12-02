@@ -4,7 +4,7 @@
 
 ## 下载
 
-直接下载 APK 装上就行：**[animelog-v1.4.5.apk](./animelog-v1.4.5.apk)**（v1.4.5，约 3.8 MB）
+直接下载 APK 装上就行：**[animelog-v1.4.5.apk](https://github.com/SukiSU-rikka/animelog/releases/download/v1.4.5/animelog-v1.4.5.apk)**（v1.4.5，约 3.8 MB）
 
 - 需要 Android 14 及以上
 - 不用登录，没有账号
